@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Logs
+Name[pt_BR]=Logs
+Comment=Inspect FreeBSD system, kernel, and Freesbee desktop logs
+Comment[pt_BR]=Inspecione logs do sistema FreeBSD, kernel e sessão Freesbee
+Exec=freesbee-logs %f
+Icon=freesbee-logs
+Terminal=false
+Categories=System;Utility;
+MimeType=text/x-log;
+Keywords=logs;syslog;dmesg;kernel;messages;debug;diagnostics;freebsd;
+StartupNotify=true
